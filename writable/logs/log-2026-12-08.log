@@ -1,0 +1,705 @@
+ERROR - 2026-12-08 05:26:25 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'tiketin_db', 3306, '', 0)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#12 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-12-08 05:26:25 --> ErrorException: require(C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\app\Views/errors/cli/error_exception.php): Failed to open stream: No such file or directory
+[Method: CLI, Route: migrate]
+in SYSTEMPATH\CLI\BaseCommand.php on line 133.
+ 1 SYSTEMPATH\CLI\BaseCommand.php(133): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\app\\Views/errors/cli/error_exception.php): Failed to open stream: No such file or directory', 'C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\codeigniter4\\framework\\system\\CLI\\BaseCommand.php', 133)
+ 2 SYSTEMPATH\CLI\BaseCommand.php(133): require()
+ 3 SYSTEMPATH\Commands\Database\Migrate.php(104): CodeIgniter\CLI\BaseCommand->showError(Object(CodeIgniter\Database\Exceptions\DatabaseException))
+ 4 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run([])
+ 5 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', [])
+ 6 SYSTEMPATH\Boot.php(461): CodeIgniter\CLI\Console->run()
+ 7 SYSTEMPATH\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 8 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-12-08 05:26:26 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'tiketin_db', 3306, '', 0)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Seeder.php(103): CodeIgniter\Database\Config::forge('default')
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(71): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run(Array)
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Seeder.php(103): CodeIgniter\Database\Config::forge('default')
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(71): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run(Array)
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-12-08 05:26:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+[Method: CLI, Route: db:seed/DatabaseSeeder]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+ 3 SYSTEMPATH\Database\Seeder.php(103): CodeIgniter\Database\Config::forge('default')
+ 4 SYSTEMPATH\Commands\Database\Seed.php(71): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+ 5 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run([...])
+ 6 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', [...])
+ 7 SYSTEMPATH\Boot.php(461): CodeIgniter\CLI\Console->run()
+ 8 SYSTEMPATH\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 9 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-12-08 05:27:28 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: /]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:27:28 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: favicon.ico]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:27:55 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: /]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:27:55 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: favicon.ico]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:28:01 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: /]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:28:01 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: favicon.ico]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+ERROR - 2026-12-08 05:29:00 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'tiketin_db', 3306, '', 0)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#12 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+ERROR - 2026-12-08 05:31:33 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'tiketin_db', 3306, '', 0)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#12 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+ERROR - 2026-12-08 05:31:33 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'tiketin_db', 3306, '', 0)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Seeder.php(103): CodeIgniter\Database\Config::forge('default')
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(71): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run(Array)
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Seeder.php(103): CodeIgniter\Database\Config::forge('default')
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(71): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run(Array)
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-12-08 05:31:33 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+[Method: CLI, Route: db:seed/DatabaseSeeder]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+ 3 SYSTEMPATH\Database\Seeder.php(103): CodeIgniter\Database\Config::forge('default')
+ 4 SYSTEMPATH\Commands\Database\Seed.php(71): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+ 5 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run([...])
+ 6 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', [...])
+ 7 SYSTEMPATH\Boot.php(461): CodeIgniter\CLI\Console->run()
+ 8 SYSTEMPATH\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 9 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-12-08 05:31:41 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: /]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:31:41 --> CodeIgniter\Filters\Exceptions\FilterException: "forcehttps" filter must have a matching alias defined.
+[Method: GET, Route: favicon.ico]
+in SYSTEMPATH\Filters\Filters.php on line 405.
+ 1 SYSTEMPATH\Filters\Filters.php(405): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('forcehttps')
+ 2 SYSTEMPATH\Filters\Filters.php(320): CodeIgniter\Filters\Filters->getRequiredFilters('before')
+ 3 SYSTEMPATH\Filters\Filters.php(354): CodeIgniter\Filters\Filters->getRequiredClasses('before')
+ 4 SYSTEMPATH\CodeIgniter.php(398): CodeIgniter\Filters\Filters->runRequired('before')
+ 5 SYSTEMPATH\CodeIgniter.php(358): CodeIgniter\CodeIgniter->runRequiredBeforeFilters(Object(CodeIgniter\Filters\Filters))
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:36:00 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: /]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:36:00 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: favicon.ico]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+ERROR - 2026-12-08 05:39:07 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'tiketin_db', 3306, '', 0)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#12 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+ERROR - 2026-12-08 05:39:08 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'tiketin_db', 3306, '', 0)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Seeder.php(103): CodeIgniter\Database\Config::forge('default')
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(71): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run(Array)
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#10 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+#3 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Database\Seeder.php(103): CodeIgniter\Database\Config::forge('default')
+#4 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(71): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+#5 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run(Array)
+#6 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#7 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#8 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#9 C:\Users\rival\Downloads\tiketin-ci4-structure\tiketin\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-12-08 05:39:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+[Method: CLI, Route: db:seed/DatabaseSeeder]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+ 3 SYSTEMPATH\Database\Seeder.php(103): CodeIgniter\Database\Config::forge('default')
+ 4 SYSTEMPATH\Commands\Database\Seed.php(71): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+ 5 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Seed->run([...])
+ 6 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:seed', [...])
+ 7 SYSTEMPATH\Boot.php(461): CodeIgniter\CLI\Console->run()
+ 8 SYSTEMPATH\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 9 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-12-08 05:39:13 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: /]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:39:14 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: favicon.ico]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:39:14 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: /]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:39:14 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: favicon.ico]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:39:15 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: /]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:39:15 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: favicon.ico]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:39:17 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: /]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:39:17 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: favicon.ico]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:46:46 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: /]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:46:46 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: favicon.ico]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:48:40 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: /]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:48:40 --> ParseError: syntax error, unexpected string content "@ | Set-Content "app\Config\Fi...", expecting end of file
+[Method: GET, Route: favicon.ico]
+in APPPATH\Config\Filters.php on line 60.
+ 1 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\vendor\\composer/../../app/Config\\Filters.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 3 SYSTEMPATH\Config\Factories.php(305): class_exists('Config\\Filters')
+ 4 SYSTEMPATH\Config\Factories.php(222): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 5 SYSTEMPATH\Config\Factories.php(162): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 6 SYSTEMPATH\Config\Factories.php(191): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 7 SYSTEMPATH\Common.php(221): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 8 SYSTEMPATH\Config\Services.php(296): config('Config\\Filters')
+ 9 SYSTEMPATH\Config\BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+10 SYSTEMPATH\Config\BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+11 SYSTEMPATH\Config\Services.php(293): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+12 SYSTEMPATH\Config\BaseService.php(334): CodeIgniter\Config\Services::filters()
+13 SYSTEMPATH\CodeIgniter.php(356): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+14 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+CRITICAL - 2026-12-08 05:49:55 --> ErrorException: Namespace declaration statement has to be the very first statement or after any declare call in the script
+[Method: GET, Route: /]
+in APPPATH\Config\Filters.php on line 4.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-08 05:49:55 --> ErrorException: Namespace declaration statement has to be the very first statement or after any declare call in the script
+[Method: GET, Route: favicon.ico]
+in APPPATH\Config\Filters.php on line 4.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2026-12-08 05:50:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-12-08 05:50:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "events/index.php"
+[Method: GET, Route: events]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('events/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('events/index', [], true)
+ 3 APPPATH\Controllers\EventController.php(28): view('events/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\EventController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventController))
+ 6 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\rival\\Downloads\\tiketin-ci4-structure\\tiketin\\public\\index.php')
+DEBUG - 2026-12-08 05:51:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 05:53:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 05:53:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 05:53:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-08 05:54:08 --> CSRF token verified.
+DEBUG - 2026-12-08 05:54:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 05:54:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 05:54:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 12:58:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 12:59:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:03:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:04:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:05:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:05:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:05:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:05:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:05:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-08 13:06:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

@@ -1,0 +1,42 @@
+/* TIKETIN Design System (PRD Section 9.1) */
+:root {
+    --tiketin-primary: #123B72;
+    --tiketin-secondary: #2563EB;
+    --tiketin-accent: #F59E0B;
+    --tiketin-bg: #F1F5F9;
+}
+
+body {
+    font-family: 'Inter', 'Poppins', sans-serif;
+    background-color: var(--tiketin-bg);
+    color: #0F172A;
+}
+
+.bg-tiketin-primary {
+    background-color: var(--tiketin-primary) !important;
+}
+
+.btn-tiketin-primary {
+    background-color: var(--tiketin-primary);
+    border-color: var(--tiketin-primary);
+    color: #FFFFFF;
+}
+
+.btn-tiketin-primary:hover {
+    background-color: #0E2F5C;
+    border-color: #0E2F5C;
+    color: #FFFFFF;
+}
+
+.btn-tiketin-accent {
+    background-color: var(--tiketin-accent);
+    border-color: var(--tiketin-accent);
+    color: #0F172A;
+    font-weight: 600;
+}
+
+.card-tiketin {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+}
